@@ -5,7 +5,15 @@ Integrantes e mini currículo:
 João Pedro Canova Nunes de Abreu
 TIA: 32017138
 
-* Formação Acadêmica: Ensino Médio Completo; Cursando Ensino Superior: Universidade Presbiteriana Mackenzie - Bacharelado em Ciência da Computação; 
+* Formação Acadêmica: Ensino Médio Completo, Cursando Ensino Superior: Universidade Presbiteriana Mackenzie - Bacharelado em Ciência da Computação; 
 * Atuação profissional: Sem experiência;
-* Interesses pessoais: Videogames (League of Legends, Genshin Impact), animes e filmes.
+* Interesses pessoais: Videogames (League of Legends, Genshin Impact), animes e filmes;
 * Interesses profissionais: modelagem de software, analise de dados e Big Data. 
+
+Renan Clepf Martins
+TIA: 32020368
+
+* Formação Acadêmica: Ensino Médio Completo, Cursando Ensino Superior: Universidade Presbiteriana Mackenzie - Bacharelado em Ciência da Computação; 
+* Atuação profissional: Sem experiência;
+* Interesses pessoais: Videogames, animes e futebol;
+* Interesses profissionais: modelagem de software, desenvolvimento de games.
