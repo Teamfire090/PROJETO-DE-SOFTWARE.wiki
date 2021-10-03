@@ -4,4 +4,4 @@
 
 * # Voluntário
 ### Atributos: Cadastro composto por: Nome, E-mail, senha e CNPJ
-### Descrição: ONG cria sua conta e disponibiliza vagas para voluntários
+### Descrição: ONG cria sua conta e disponibiliza vagas para voluntários nas contribuições para sociedade
