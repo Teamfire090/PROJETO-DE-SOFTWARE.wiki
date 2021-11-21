@@ -1,0 +1,1 @@
+## Diagrama de classe: ![](https://cdn.discordapp.com/attachments/909528077632147476/912081925731139634/unknown.png)
