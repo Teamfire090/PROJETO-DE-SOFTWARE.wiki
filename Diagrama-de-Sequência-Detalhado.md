@@ -1,6 +1,6 @@
-# Voluntário:
+# Candidatar A Vaga:
 
-![](https://cdn.discordapp.com/attachments/909528077632147476/909540488829353984/unknown.png)
+![](https://cdn.discordapp.com/attachments/909528077632147476/913236048186843146/unknown.png)
 
-# ONG: 
-![](https://cdn.discordapp.com/attachments/909528077632147476/909540547465711676/unknown.png)
+# Divulgar Vagas: 
+![](https://cdn.discordapp.com/attachments/909528077632147476/913236088657698846/unknown.png)
