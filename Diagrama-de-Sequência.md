@@ -1,4 +1,4 @@
-# Canditar a vaga
-![](https://cdn.discordapp.com/attachments/909528077632147476/912070510618214450/unknown.png)
+# Candidatar a vaga
+![](https://cdn.discordapp.com/attachments/909528077632147476/913236827295600691/unknown.png)
 # Divulgar Vagas
-![](https://cdn.discordapp.com/attachments/909528077632147476/912071046595768320/unknown.png)
+![](https://cdn.discordapp.com/attachments/909528077632147476/913236857200967700/unknown.png)
